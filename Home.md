@@ -3,7 +3,7 @@
 
 
 ## 二、更新日志
-![调通了halcon节点保存的逻辑](https://github.com/susigo/VisionFlowPro/blob/master/NodeEditorPro/showcase/QQ%E5%BD%95%E5%B1%8F20220921011918%5B00_00_32--00_00_52%5D.gif)
+![调通了halcon节点保存的逻辑](https://github.com/susigo/VisionFlowPro/blob/master/NodeEditorPro/showcase/showcase4.gif)
 
 2022/09/23
 
