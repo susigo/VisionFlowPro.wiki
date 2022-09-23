@@ -3,7 +3,8 @@
 
 
 ## 二、更新日志
+1、可以保存项目与读取项目
+2、添加了SelectRegion的节点、添加了Connection节点。
 ![调通了halcon节点保存的逻辑](https://github.com/susigo/VisionFlowPro/blob/master/NodeEditorPro/showcase/showcase4.gif)
-
 2022/09/23
 
